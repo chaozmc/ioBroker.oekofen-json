@@ -46,8 +46,7 @@ This adapter would not have been possible without the great work of Markus Feile
 -->
 
 ### **WORK IN PROGRESS**
-- (copilot) Adapter requires node.js >= 22.19.0 now
-- (copilot) Adapter requires node.js >= 22 now
+- (copilot) Adapter requires node.js >= 22.22.2 now
 - (copilot) Adapter requires admin >= 7.7.22 now
 
 ### 2.0.0 (2025-11-26)
